@@ -7,7 +7,7 @@ huggingface_hub==1.11.0
 instructor==1.15.1
 jaxtyping==0.3.9
 Jinja2==3.1.6
-lm_eval==0.4.11
+lm_eval==0.4.5
 matplotlib==3.10.9
 modal==1.4.2
 networkx==3.6
