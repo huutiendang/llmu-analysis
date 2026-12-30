@@ -31,3 +31,5 @@ An example of running RAd w/ truth:
 bash experiments/extract_truth_vector.sh
 bash experiments/rm/rad.sh
 ```
+We will revise and refactor the code, with guidelines to reproduce after peer review
+
